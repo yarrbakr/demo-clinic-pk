@@ -2,7 +2,7 @@
 
 A modern, responsive clinic website built with pure HTML5, CSS3, and vanilla JavaScript.
 
-**Live Demo:** [carepointclinic.netlify.app](https://carepointclinic.netlify.app)
+**Live Demo:** [carepoint-clinic.netlify.app](https://carepoint-clinic.netlify.app)
 
 ## Features
 - Fully mobile-responsive
